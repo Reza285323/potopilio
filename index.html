@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aplikasi Web Multi Halaman</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="marquee-container">
+    <marquee behavior="scroll" direction="left" scrollamount="6" id="marquee-text">
+      Selamat datang di aplikasi web multi halaman kami! Selalu update dengan konten terbaru.
+    </marquee>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="#" data-page="beranda" class="active">Beranda</a></li>
+      <li><a href="#" data-page="galeri">Galeri</a></li>
+      <li><a href="#" data-page="profil">Profil</a></li>
+      <li><a href="#" data-page="kontak">Kontak</a></li>
+      <li><a href="#" data-page="video">Video</a></li>
+    </ul>
+  </nav>
+
+  <main id="content">
+    <!-- Konten halaman akan muncul di sini -->
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
